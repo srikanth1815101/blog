@@ -1,0 +1,20 @@
+{{- /*
+  Keep exactly one <h1> per page: the post title from the template.
+  - A "# Heading" in the Markdown body that only repeats the page title is left out.
+  - If the body uses other "# " headings, every heading moves down one level
+    (# -> h2, ## -> h3, ...), so the outline stays the same shape.
+  Fenced code blocks are ignored, so "# comments" in code don't count.
+  Posts written in the admin can keep using "#" headings as before.
+*/ -}}
+{{- $title := lower (strings.TrimSpace .Page.Title) -}}
+{{- $text := .Text | plainify | htmlUnescape | strings.TrimSpace -}}
+{{- if and (eq .Level 1) (eq (lower $text) $title) -}}
+{{- else -}}
+  {{- $body := replaceRE "(?s)(```|~~~).*?(```|~~~)" "" .Page.RawContent -}}
+  {{- $shift := 0 -}}
+  {{- range findRE `(?m)^# +.+$` $body -}}
+    {{- if ne (lower (strings.TrimSpace (strings.TrimPrefix "#" .))) $title }}{{ $shift = 1 }}{{ end -}}
+  {{- end -}}
+  {{- $level := math.Min 6 (add .Level $shift) | int -}}
+<h{{ $level }} id="{{ .Anchor }}"{{ with .Attributes.class }} class="{{ . }}"{{ end }}>{{ .Text }}</h{{ $level }}>
+{{- end -}}

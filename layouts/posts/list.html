@@ -59,7 +59,7 @@
           <a href="{{ .RelPermalink }}" class="block group post-card w-full"
             data-title="{{ .Title | lower }}"
             data-summary="{{ .Summary | plainify | lower }}"
-            data-tags="{{ delimit .Params.tags "," | lower }}"
+            data-tags="{{ delimit (.Params.tags | default slice) "," | lower }}"
             data-date="{{ .Date.Format "2006-01-02" }}"
             data-title-sort="{{ .Title | lower }}"
           >
