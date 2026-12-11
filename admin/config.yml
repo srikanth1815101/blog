@@ -14,13 +14,13 @@ collections:
     format: "frontmatter"
     extension: "md"
     fields:
-      - { label: "Title", name: "title", widget: "string" }
-      - { label: "Description", name: "description", widget: "string" }
+      - { label: "Title", name: "title", widget: "string", hint: "Aim for under 60 characters so Google shows the full title." }
+      - { label: "Description", name: "description", widget: "text", hint: "1-2 sentences, about 140-160 characters. Shown under the title in Google and on the blog cards, so write it to make people click." }
       - { label: "Date", name: "date", widget: "datetime" }
-      - { label: "Tags", name: "tags", widget: "list", default: [] }
-      - { label: "Thumbnail", name: "thumbnail", widget: "image" }
+      - { label: "Tags", name: "tags", widget: "list", default: [], hint: "3-6 short topic tags, separated by commas." }
+      - { label: "Thumbnail", name: "thumbnail", widget: "image", hint: "Wide image, ideally 1200 x 630 or 1200 x 675 px, under 300 KB. Used on the blog cards and when the link is shared." }
       - { label: "Reading Time", name: "readingTime", widget: "number" }
       - { label: "Draft", name: "draft", widget: "boolean", default: false }
-      - { label: "Body", name: "body", widget: "markdown" }
+      - { label: "Body", name: "body", widget: "markdown", hint: "Start with the first paragraph; the title is shown automatically. Use Heading 2 for sections and Heading 3 for sub-sections." }
 
 site_url: https://admin.csrgo.com/
