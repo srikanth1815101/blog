@@ -1,0 +1,19 @@
+{{- /* Public feed of latest posts, consumed by csrgo.com homepage. URL: https://blog.csrgo.com/index.json */ -}}
+{{- $posts := where (where site.RegularPages "Section" "posts") "Draft" false -}}
+{{- $items := slice -}}
+{{- range first 12 $posts.ByDate.Reverse -}}
+  {{- $img := "" -}}
+  {{- with .Params.thumbnail -}}{{- $img = absURL . -}}{{- end -}}
+  {{- $desc := .Description | default (.Summary | plainify) | plainify | htmlUnescape | truncate 220 -}}
+  {{- $items = $items | append (dict
+      "title" (.Title | htmlUnescape)
+      "url" .Permalink
+      "description" $desc
+      "image" $img
+      "date" (.Date.Format "2006-01-02")
+      "dateDisplay" (.Date.Format "Jan 2, 2006")
+      "readingTime" (.Params.readingTime | default .ReadingTime)
+      "tags" (.Params.tags | default slice)
+  ) -}}
+{{- end -}}
+{{- dict "version" 1 "site" site.Title "home" site.BaseURL "updated" (now.UTC.Format "2006-01-02T15:04:05Z") "posts" $items | jsonify (dict "indent" "  ") -}}

@@ -2,10 +2,8 @@ baseURL = "https://blog.csrgo.com/"
 languageCode = "en-us"
 title = "CSRGO Blog"
 
-[services.googleAnalytics]
-  id = "G-985YFQTWCK"
-
 [params]
+  googleAnalytics = "G-PXZNXG3E2R"
   description = "Uncover AI Tools, Dev Roadmaps & Cutting-Edge Tech"
   author = "CSRGO"
   github = "https://github.com/csrgo"
@@ -28,6 +26,11 @@ title = "CSRGO Blog"
     name = "About"
     url = "/about/"
     weight = 3
+  [[menu.main]]
+    identifier = "contact"
+    name = "Contact"
+    url = "/contact/"
+    weight = 4
 
 [markup]
   [markup.goldmark]
@@ -55,3 +58,13 @@ includeNewer = true
 name = "tags"
 weight = 100
 # Optionally, you can add more indices (e.g., categories) if needed 
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+# Only used by "hugo server" (local dev). GitHub Pages already sends this header in production.
+[server]
+  [[server.headers]]
+    for = "/index.json"
+    [server.headers.values]
+      Access-Control-Allow-Origin = "*"

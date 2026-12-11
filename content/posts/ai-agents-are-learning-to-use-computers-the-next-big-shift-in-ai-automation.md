@@ -15,7 +15,7 @@ thumbnail: /images/uploads/31102026.jpeg
 readingTime: 5
 draft: false
 ---
-# AI Agents Are Learning to Use Computers: The Next Big Shift in AI Automation
+## AI Agents Are Learning to Use Computers: The Next Big Shift in AI Automation
 
 AI assistants have become good at writing, coding, summarizing and answering questions. But the next stage of AI is moving beyond conversation.
 
@@ -23,7 +23,7 @@ AI assistants have become good at writing, coding, summarizing and answering que
 
 Instead of explaining how to perform an action, these systems can increasingly attempt to perform it themselves. This shift could change how developers, businesses and everyday users work with computers.
 
-## From Chatbots to Computer-Using Agents
+### From Chatbots to Computer-Using Agents
 
 Traditional chatbots generate responses. Computer-use agents can also observe a screen, interact with controls and verify the results of their actions.
 
@@ -38,17 +38,17 @@ For example, instead of asking AI how to organize a spreadsheet, a user could as
 
 The important difference is that AI is moving from generating instructions to attempting to execute them.
 
-## Two Recent Announcements Show Where AI Is Heading
+### Two Recent Announcements Show Where AI Is Heading
 
 Recent model announcements highlight two important directions in agentic AI.
 
-### OpenAI GPT-6.1 Terra
+#### OpenAI GPT-6.1 Terra
 
 Introduced on October 26, 2026, GPT-6.1 Terra combines visual reasoning with precise computer interaction. It is designed for practical work involving applications, documents, forms and other computer-based tasks.
 
 OpenAI also reports improvements in computer-use benchmarks, coding performance and efficiency compared with its previous Terra model.
 
-### Google Gemini 4 Carbon
+#### Google Gemini 4 Carbon
 
 Announced on October 28, 2026, Gemini 4 Carbon takes a different direction. Its focus is advanced cybersecurity, coding and long-running engineering tasks.
 
@@ -56,7 +56,7 @@ Google reports strong results in vulnerability discovery, exploitation testing a
 
 These announcements demonstrate that AI development is expanding beyond conversational ability towards systems that can work through complex tasks with greater autonomy.
 
-## Where Could AI Agents Make a Difference?
+### Where Could AI Agents Make a Difference?
 
 The possibilities extend across several areas:
 
@@ -72,7 +72,7 @@ For developers and businesses, the opportunity is not simply faster text generat
 
 However, traditional APIs and scripts will remain useful for predictable, repetitive operations. AI agents are particularly interesting when a task requires interpreting information and adapting to changing conditions.
 
-## The Challenges: Reliability and Security
+### The Challenges: Reliability and Security
 
 Giving AI the ability to operate a computer also introduces new risks.
 
@@ -88,7 +88,7 @@ A responsible implementation should include:
 
 > The goal should not be to give AI unlimited control. It should be to give it only the access required to complete a task safely.
 
-## What Comes Next?
+### What Comes Next?
 
 Computer-use agents represent an important step towards more capable AI systems. Instead of manually coordinating every small operation, users may increasingly describe an outcome and let an agent handle the steps involved.
 

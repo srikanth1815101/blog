@@ -38,11 +38,11 @@ Let’s break it down step by step.
 
 - - -
 
-# Phase 1: Strong Core Java Foundation (Non-Negotiable)
+## Phase 1: Strong Core Java Foundation (Non-Negotiable)
 
 Before Spring Boot, before microservices — you must master **Core Java**.
 
-## 1. Language Fundamentals
+### 1. Language Fundamentals
 
 You should deeply understand:
 
@@ -63,7 +63,7 @@ You should deeply understand:
 
 > “Companies don’t hire Java syntax writers. They hire problem solvers who understand how Java behaves internally.”
 
-### Market Expectation (2026)
+#### Market Expectation (2026)
 
 Even service-based companies now expect:
 
@@ -74,7 +74,7 @@ Even service-based companies now expect:
 
 - - -
 
-# Phase 2: Data Structures & Problem Solving
+## Phase 2: Data Structures & Problem Solving
 
 You don’t need competitive programming level expertise — but you must be comfortable with:
 
@@ -88,7 +88,7 @@ You don’t need competitive programming level expertise — but you must be com
 * Sliding Window
 * Two Pointer technique
 
-### Why This Matters
+#### Why This Matters
 
 Product-based companies test:
 
@@ -100,11 +100,11 @@ Freshers must focus heavily here.
 
 - - -
 
-# Phase 3: Databases (SQL is Mandatory)
+## Phase 3: Databases (SQL is Mandatory)
 
 Backend without database knowledge is incomplete.
 
-## Must Know
+### Must Know
 
 * SQL basics (SELECT, JOIN, GROUP BY)
 * Indexing
@@ -113,14 +113,14 @@ Backend without database knowledge is incomplete.
 * ACID properties
 * Query optimization basics
 
-### Advanced (Highly Recommended)
+#### Advanced (Highly Recommended)
 
 * Execution plans
 * Locking mechanisms
 * Deadlocks
 * Connection pooling
 
-## Database Technologies
+### Database Technologies
 
 * MySQL / PostgreSQL
 * Basic knowledge of NoSQL (MongoDB)
@@ -129,11 +129,11 @@ Backend without database knowledge is incomplete.
 
 - - -
 
-# Phase 4: Spring & Spring Boot Mastery
+## Phase 4: Spring & Spring Boot Mastery
 
 In 2026, **Spring Boot is the default backend framework in enterprise Java.**
 
-## Core Concepts
+### Core Concepts
 
 * Dependency Injection
 * Spring IoC container
@@ -143,7 +143,7 @@ In 2026, **Spring Boot is the default backend framework in enterprise Java.**
 * Validation
 * Logging
 
-## Spring Data JPA / Hibernate
+### Spring Data JPA / Hibernate
 
 * Entity mapping
 * Lazy vs Eager loading
@@ -151,13 +151,13 @@ In 2026, **Spring Boot is the default backend framework in enterprise Java.**
 * JPQL
 * Pagination & Sorting
 
-## Spring Security
+### Spring Security
 
 * JWT authentication
 * Role-based authorization
 * OAuth2 basics
 
-### Enterprise Expectation
+#### Enterprise Expectation
 
 Mid-level developers must:
 
@@ -167,11 +167,11 @@ Mid-level developers must:
 
 - - -
 
-# Phase 5: API Design & Microservices
+## Phase 5: API Design & Microservices
 
 Modern backend roles demand more than monolithic applications.
 
-## REST API Design
+### REST API Design
 
 * Proper HTTP methods
 * Status codes
@@ -179,7 +179,7 @@ Modern backend roles demand more than monolithic applications.
 * API versioning
 * Exception response standardization
 
-## Microservices Architecture
+### Microservices Architecture
 
 * Service-to-service communication
 * Load balancing
@@ -192,11 +192,11 @@ Modern backend roles demand more than monolithic applications.
 
 - - -
 
-# Phase 6: DevOps & Deployment Basics
+## Phase 6: DevOps & Deployment Basics
 
 In 2026, backend developers are expected to understand deployment.
 
-## Must Know
+### Must Know
 
 * Git (branching strategy)
 * Docker basics
@@ -204,7 +204,7 @@ In 2026, backend developers are expected to understand deployment.
 * Environment variables
 * Application configuration management
 
-## Cloud Knowledge
+### Cloud Knowledge
 
 At least one cloud platform:
 
@@ -219,11 +219,11 @@ Even if you're not a DevOps engineer, you must understand:
 
 - - -
 
-# Phase 7: System Design (For 3+ Years Experience)
+## Phase 7: System Design (For 3+ Years Experience)
 
 For experienced professionals, this becomes critical.
 
-## Learn:
+### Learn:
 
 * Designing scalable backend systems
 * Caching strategies
@@ -236,11 +236,11 @@ Product companies heavily test this.
 
 - - -
 
-# Phase 8: AI in Backend Development (2026 Trend)
+## Phase 8: AI in Backend Development (2026 Trend)
 
 AI is not replacing backend developers — but it is changing workflows.
 
-## How Professionals Use AI
+### How Professionals Use AI
 
 * Code refactoring
 * Generating boilerplate
@@ -248,7 +248,7 @@ AI is not replacing backend developers — but it is changing workflows.
 * Debug assistance
 * Documentation generation
 
-## What You Must Know
+### What You Must Know
 
 * Never blindly trust generated code
 * Always review for security
@@ -259,9 +259,9 @@ AI is not replacing backend developers — but it is changing workflows.
 
 - - -
 
-# Experience-Based Expectations
+## Experience-Based Expectations
 
-## 🎓 Freshers (0–2 Years)
+### 🎓 Freshers (0–2 Years)
 
 Companies expect:
 
@@ -280,7 +280,7 @@ Focus:
 
 - - -
 
-## 👨‍💻 3–6 Years Experience
+### 👨‍💻 3–6 Years Experience
 
 Companies expect:
 
@@ -300,7 +300,7 @@ Focus:
 
 - - -
 
-## 🏗 7+ Years
+### 🏗 7+ Years
 
 Companies expect:
 
@@ -319,16 +319,16 @@ Focus:
 
 - - -
 
-# Service-Based vs Product-Based Expectations
+## Service-Based vs Product-Based Expectations
 
-## Service-Based Companies
+### Service-Based Companies
 
 * Strong fundamentals
 * Client-facing communication
 * Quick adaptability
 * Ability to work on legacy systems
 
-## Product-Based Companies
+### Product-Based Companies
 
 * Strong DSA
 * System design rounds
@@ -338,7 +338,7 @@ Focus:
 
 - - -
 
-# How Competitors Are Upskilling in 2026
+## How Competitors Are Upskilling in 2026
 
 Top candidates are:
 
@@ -353,7 +353,7 @@ They are not just learning syntax — they are building **real-world readiness**
 
 - - -
 
-# Common Mistakes to Avoid
+## Common Mistakes to Avoid
 
 ❌ Learning frameworks without understanding core Java\
 ❌ Ignoring SQL optimization\
@@ -363,32 +363,32 @@ They are not just learning syntax — they are building **real-world readiness**
 
 - - -
 
-# A Practical 6-Month Action Plan
+## A Practical 6-Month Action Plan
 
-## Month 1–2
+### Month 1–2
 
 * Core Java
 * Collections
 * DSA basics
 
-## Month 3
+### Month 3
 
 * SQL + Database
 * Build CRUD project
 
-## Month 4
+### Month 4
 
 * Spring Boot
 * REST APIs
 * Security basics
 
-## Month 5
+### Month 5
 
 * Microservices
 * Docker
 * Deploy to cloud
 
-## Month 6
+### Month 6
 
 * System design basics
 * Performance tuning
@@ -396,7 +396,7 @@ They are not just learning syntax — they are building **real-world readiness**
 
 - - -
 
-# Final Takeaway
+## Final Takeaway
 
 In 2026, becoming a Java backend developer means becoming:
 

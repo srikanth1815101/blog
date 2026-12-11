@@ -25,7 +25,7 @@ draft: false
 ---
 <!--StartFragment-->
 
-# Introduction
+## Introduction
 
 Artificial intelligence is rapidly becoming a **core layer of modern software systems**. Organizations are integrating AI into:
 
@@ -51,9 +51,9 @@ Understanding which course is relevant for your role can help you **prioritize l
 
 - - -
 
-# Claude Code in Action
+## Claude Code in Action
 
-## What the Course Teaches
+### What the Course Teaches
 
 This course focuses on integrating **Claude Code** into a real development workflow.
 
@@ -67,7 +67,7 @@ Developers learn how AI can assist with:
 
 It demonstrates how Claude interacts with repositories, context files, and development environments.
 
-## Who Should Take This Course
+### Who Should Take This Course
 
 This course is highly relevant for:
 
@@ -77,7 +77,7 @@ This course is highly relevant for:
 * DevOps engineers
 * Engineering teams adopting AI coding assistants
 
-## Why It Matters in Enterprise Development
+### Why It Matters in Enterprise Development
 
 In large organizations, developers often work with **complex and legacy codebases**.
 
@@ -92,9 +92,9 @@ For teams adopting **AI-assisted software development**, this course is extremel
 
 - - -
 
-# Claude 101
+## Claude 101
 
-## What the Course Teaches
+### What the Course Teaches
 
 Claude 101 introduces the **core capabilities of Claude models** and how they can be used in everyday professional tasks.
 
@@ -107,7 +107,7 @@ Topics include:
 
 The course focuses on **AI usability rather than deep technical implementation**.
 
-## Who Should Take This Course
+### Who Should Take This Course
 
 Claude 101 is ideal for:
 
@@ -117,7 +117,7 @@ Claude 101 is ideal for:
 * analysts and consultants
 * knowledge workers
 
-## Why It Matters in Enterprise Environments
+### Why It Matters in Enterprise Environments
 
 Many organizations face challenges with **unstructured AI usage**.
 
@@ -134,9 +134,9 @@ For developers, it serves as a **foundation before moving to advanced AI enginee
 
 - - -
 
-# AI Fluency: Framework & Foundations
+## AI Fluency: Framework & Foundations
 
-## What the Course Teaches
+### What the Course Teaches
 
 AI Fluency focuses on teaching professionals **how to collaborate with AI systems responsibly and effectively**.
 
@@ -150,7 +150,7 @@ Key topics include:
 
 The goal is to develop **structured thinking around AI collaboration**, not just tool usage.
 
-## Who Should Take This Course
+### Who Should Take This Course
 
 This course is useful for:
 
@@ -161,7 +161,7 @@ This course is useful for:
 * analysts
 * consultants
 
-## Enterprise Benefits
+### Enterprise Benefits
 
 As AI becomes integrated into business processes, professionals must learn how to:
 
@@ -174,9 +174,9 @@ Developers benefit by learning **best practices for AI-assisted engineering work
 
 - - -
 
-# Building with the Claude API
+## Building with the Claude API
 
-## What the Course Teaches
+### What the Course Teaches
 
 This is one of the **most important courses for developers**.
 
@@ -192,7 +192,7 @@ Topics include:
 
 Developers also learn architectural patterns used in **real production AI systems**.
 
-## Who Should Take This Course
+### Who Should Take This Course
 
 Best suited for:
 
@@ -202,7 +202,7 @@ Best suited for:
 * Full-stack developers
 * Software architects
 
-## Enterprise Benefits
+### Enterprise Benefits
 
 Modern enterprise applications increasingly integrate AI features such as:
 
@@ -215,9 +215,9 @@ Understanding AI APIs enables developers to **embed AI capabilities directly int
 
 - - -
 
-# Introduction to Model Context Protocol (MCP)
+## Introduction to Model Context Protocol (MCP)
 
-## What the Course Teaches
+### What the Course Teaches
 
 Model Context Protocol (MCP) enables AI models to connect with **external tools, services, and data sources**.
 
@@ -234,7 +234,7 @@ The course focuses on three MCP primitives:
 * resources
 * prompts
 
-## Who Should Take This Course
+### Who Should Take This Course
 
 Most relevant for:
 
@@ -243,7 +243,7 @@ Most relevant for:
 * platform engineers
 * developers building AI assistants
 
-## Enterprise Benefits
+### Enterprise Benefits
 
 Enterprise AI systems must interact with **real organizational data**.
 
@@ -258,9 +258,9 @@ MCP allows AI models to **securely access and interact with these systems**, mak
 
 - - -
 
-# AI Fluency for Educators
+## AI Fluency for Educators
 
-## What the Course Teaches
+### What the Course Teaches
 
 This course helps educators integrate AI into teaching practices.
 
@@ -271,7 +271,7 @@ Topics include:
 * responsible AI usage in education
 * AI-supported learning strategies
 
-## Who Should Take This Course
+### Who Should Take This Course
 
 Designed for:
 
@@ -282,9 +282,9 @@ Designed for:
 
 - - -
 
-# AI Fluency for Students
+## AI Fluency for Students
 
-## What the Course Teaches
+### What the Course Teaches
 
 This course helps students learn how to use AI responsibly in academic and career contexts.
 
@@ -295,7 +295,7 @@ Topics include:
 * research assistance using AI
 * career planning with AI tools
 
-## Who Should Take This Course
+### Who Should Take This Course
 
 Ideal for:
 
@@ -308,9 +308,9 @@ Students who develop AI fluency gain **valuable skills for the modern job market
 
 - - -
 
-# Model Context Protocol: Advanced Topics
+## Model Context Protocol: Advanced Topics
 
-## What the Course Teaches
+### What the Course Teaches
 
 This advanced course explores **production-level MCP implementations**.
 
@@ -322,7 +322,7 @@ Topics include:
 * file system integration
 * transport mechanisms
 
-## Who Should Take This Course
+### Who Should Take This Course
 
 Best suited for:
 
@@ -331,7 +331,7 @@ Best suited for:
 * infrastructure engineers
 * enterprise architects
 
-## Enterprise Benefits
+### Enterprise Benefits
 
 Organizations building AI platforms require **scalable and reliable integrations**.
 
@@ -339,9 +339,9 @@ This course teaches developers how to design **robust MCP systems suitable for p
 
 - - -
 
-# Claude with Amazon Bedrock
+## Claude with Amazon Bedrock
 
-## What the Course Teaches
+### What the Course Teaches
 
 This course focuses on deploying Claude models using **Amazon Bedrock**.
 
@@ -351,7 +351,7 @@ Topics include:
 * managing AI workloads in the cloud
 * connecting AI models with AWS services
 
-## Who Should Take This Course
+### Who Should Take This Course
 
 Relevant for:
 
@@ -360,7 +360,7 @@ Relevant for:
 * backend developers working on AWS
 * platform engineers
 
-## Enterprise Benefits
+### Enterprise Benefits
 
 Many organizations deploy AI workloads in the cloud.
 
@@ -372,9 +372,9 @@ This course helps developers:
 
 - - -
 
-# Claude with Google Cloud Vertex AI
+## Claude with Google Cloud Vertex AI
 
-## What the Course Teaches
+### What the Course Teaches
 
 This course explains how to use Claude models with **Google Cloud Vertex AI**.
 
@@ -384,7 +384,7 @@ Topics include:
 * building AI applications on cloud platforms
 * integrating AI services with existing infrastructure
 
-## Who Should Take This Course
+### Who Should Take This Course
 
 Useful for:
 
@@ -393,15 +393,15 @@ Useful for:
 * backend developers working with Google Cloud
 * DevOps engineers
 
-## Enterprise Benefits
+### Enterprise Benefits
 
 Companies using Google Cloud can deploy AI applications **directly within their existing cloud ecosystem**, reducing complexity and improving scalability.
 
 - - -
 
-# Teaching AI Fluency
+## Teaching AI Fluency
 
-## What the Course Teaches
+### What the Course Teaches
 
 This course focuses on teaching others how to develop **AI fluency skills**.
 
@@ -411,7 +411,7 @@ Topics include:
 * evaluating AI literacy
 * teaching responsible AI usage
 
-## Who Should Take This Course
+### Who Should Take This Course
 
 Relevant for:
 
@@ -424,9 +424,9 @@ Organizations can use these frameworks to create **internal AI training programs
 
 - - -
 
-# AI Fluency for Nonprofits
+## AI Fluency for Nonprofits
 
-## What the Course Teaches
+### What the Course Teaches
 
 This course teaches nonprofit organizations how to use AI tools to increase efficiency and impact.
 
@@ -436,7 +436,7 @@ Topics include:
 * workflow automation
 * responsible AI adoption
 
-## Who Should Take This Course
+### Who Should Take This Course
 
 Designed for:
 
@@ -446,9 +446,9 @@ Designed for:
 
 - - -
 
-# Introduction to Agent Skills
+## Introduction to Agent Skills
 
-## What the Course Teaches
+### What the Course Teaches
 
 This course focuses on building **Claude Skills**, reusable instructions that enable AI agents to perform tasks automatically.
 
@@ -459,7 +459,7 @@ Developers learn how to:
 * distribute skills across teams
 * manage reusable AI workflows
 
-## Who Should Take This Course
+### Who Should Take This Course
 
 Important for:
 
@@ -468,7 +468,7 @@ Important for:
 * automation engineers
 * developer platform teams
 
-## Enterprise Benefits
+### Enterprise Benefits
 
 Agent-based systems are emerging as a **major trend in AI software development**.
 
@@ -480,7 +480,7 @@ Skills allow organizations to build:
 
 - - -
 
-# Why Anthropic Academy Matters for Enterprise Developers
+## Why Anthropic Academy Matters for Enterprise Developers
 
 Anthropic Academy reflects a major shift in the software industry.
 
@@ -497,7 +497,7 @@ will have a **significant advantage in the modern job market**.
 
 - - -
 
-# Final Thoughts
+## Final Thoughts
 
 Anthropic Academy offers one of the most comprehensive learning paths for professionals exploring **AI-powered software development**.
 
@@ -521,7 +521,7 @@ These courses help developers build **AI-enabled enterprise systems**, which are
 
 - - -
 
-# 📚 Explore the Courses
+## 📚 Explore the Courses
 
 You can explore the full Anthropic Academy course catalog here:
 

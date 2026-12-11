@@ -21,266 +21,266 @@ draft: false
 ---
 <!--StartFragment-->
 
-# 🔹 SECTION 1: Core Java Fundamentals (Freshers – 0–2 Years)
+## 🔹 SECTION 1: Core Java Fundamentals (Freshers – 0–2 Years)
 
 These are the **foundation questions** almost every company asks.
 
-### 1. What is Java? What are its key features?
+#### 1. What is Java? What are its key features?
 
-### 2. What is JVM, JRE, and JDK? Differences?
+#### 2. What is JVM, JRE, and JDK? Differences?
 
-### 3. What makes Java platform independent?
+#### 3. What makes Java platform independent?
 
-### 4. Explain OOP principles.
+#### 4. Explain OOP principles.
 
 * Encapsulation
 * Abstraction
 * Inheritance
 * Polymorphism
 
-### 5. What is method overloading vs method overriding?
+#### 5. What is method overloading vs method overriding?
 
-### 6. What is the difference between == and equals()?
+#### 6. What is the difference between == and equals()?
 
-### 7. What is String pool?
+#### 7. What is String pool?
 
-### 8. Why is String immutable?
+#### 8. Why is String immutable?
 
-### 9. Difference between String, StringBuilder, and StringBuffer?
+#### 9. Difference between String, StringBuilder, and StringBuffer?
 
-### 10. What is the difference between final, finally, and finalize()?
+#### 10. What is the difference between final, finally, and finalize()?
 
 - - -
 
-# 🔹 SECTION 2: Memory & JVM Internals
+## 🔹 SECTION 2: Memory & JVM Internals
 
 Very common in product companies.
 
-### 11. How does Java memory management work?
+#### 11. How does Java memory management work?
 
-### 12. What are Heap and Stack memory?
+#### 12. What are Heap and Stack memory?
 
-### 13. What is Garbage Collection?
+#### 13. What is Garbage Collection?
 
-### 14. Types of Garbage Collectors in Java?
+#### 14. Types of Garbage Collectors in Java?
 
-### 15. What is OutOfMemoryError?
+#### 15. What is OutOfMemoryError?
 
-### 16. What is PermGen / Metaspace?
+#### 16. What is PermGen / Metaspace?
 
-### 17. What is classloader?
+#### 17. What is classloader?
 
-### 18. What are strong, weak, soft references?
+#### 18. What are strong, weak, soft references?
 
-### 19. What is escape analysis?
+#### 19. What is escape analysis?
 
-### 20. How to tune JVM performance?
+#### 20. How to tune JVM performance?
 
 - - -
 
-# 🔹 SECTION 3: Collections Framework (Very Important)
+## 🔹 SECTION 3: Collections Framework (Very Important)
 
 Frequently asked in all companies.
 
-### 21. Difference between List, Set, Map?
+#### 21. Difference between List, Set, Map?
 
-### 22. Difference between ArrayList and LinkedList?
+#### 22. Difference between ArrayList and LinkedList?
 
-### 23. How HashMap works internally?
+#### 23. How HashMap works internally?
 
-### 24. What is hashing?
+#### 24. What is hashing?
 
-### 25. What happens during HashMap collision?
+#### 25. What happens during HashMap collision?
 
-### 26. Difference between HashMap and ConcurrentHashMap?
+#### 26. Difference between HashMap and ConcurrentHashMap?
 
-### 27. Difference between HashSet and TreeSet?
+#### 27. Difference between HashSet and TreeSet?
 
-### 28. What is Comparable vs Comparator?
+#### 28. What is Comparable vs Comparator?
 
-### 29. What is fail-fast and fail-safe iterator?
+#### 29. What is fail-fast and fail-safe iterator?
 
-### 30. How does LinkedHashMap work?
-
-- - -
-
-# 🔹 SECTION 4: Exception Handling
-
-### 31. Checked vs Unchecked exceptions?
-
-### 32. What is try-with-resources?
-
-### 33. Can we catch multiple exceptions?
-
-### 34. What is custom exception?
-
-### 35. Difference between throw and throws?
-
-### 36. What happens if exception is not handled?
-
-### 37. What is finally block?
-
-### 38. Can finally block not execute?
-
-### 39. Best practices for exception handling?
-
-### 40. What is suppressed exception?
+#### 30. How does LinkedHashMap work?
 
 - - -
 
-# 🔹 SECTION 5: Multithreading & Concurrency (Mid-Level Focus)
+## 🔹 SECTION 4: Exception Handling
+
+#### 31. Checked vs Unchecked exceptions?
+
+#### 32. What is try-with-resources?
+
+#### 33. Can we catch multiple exceptions?
+
+#### 34. What is custom exception?
+
+#### 35. Difference between throw and throws?
+
+#### 36. What happens if exception is not handled?
+
+#### 37. What is finally block?
+
+#### 38. Can finally block not execute?
+
+#### 39. Best practices for exception handling?
+
+#### 40. What is suppressed exception?
+
+- - -
+
+## 🔹 SECTION 5: Multithreading & Concurrency (Mid-Level Focus)
 
 Highly important for product companies.
 
-### 41. What is thread in Java?
+#### 41. What is thread in Java?
 
-### 42. Difference between process and thread?
+#### 42. Difference between process and thread?
 
-### 43. How to create a thread?
+#### 43. How to create a thread?
 
-### 44. Runnable vs Callable?
+#### 44. Runnable vs Callable?
 
-### 45. What is synchronization?
+#### 45. What is synchronization?
 
-### 46. What is deadlock?
+#### 46. What is deadlock?
 
-### 47. What is volatile keyword?
+#### 47. What is volatile keyword?
 
-### 48. What is thread pool?
+#### 48. What is thread pool?
 
-### 49. What is Executor framework?
+#### 49. What is Executor framework?
 
-### 50. What is CompletableFuture?
-
-- - -
-
-# 🔹 SECTION 6: Java 8+ Features (Very Frequently Asked)
-
-### 51. What are functional interfaces?
-
-### 52. What is Lambda expression?
-
-### 53. What is Stream API?
-
-### 54. Intermediate vs Terminal operations?
-
-### 55. What is Optional?
-
-### 56. What is method reference?
-
-### 57. Difference between map() and flatMap()?
-
-### 58. What is parallel stream?
-
-### 59. What are default methods?
-
-### 60. What is Date/Time API?
+#### 50. What is CompletableFuture?
 
 - - -
 
-# 🔹 SECTION 7: Spring & Spring Boot (3–6 Years)
+## 🔹 SECTION 6: Java 8+ Features (Very Frequently Asked)
+
+#### 51. What are functional interfaces?
+
+#### 52. What is Lambda expression?
+
+#### 53. What is Stream API?
+
+#### 54. Intermediate vs Terminal operations?
+
+#### 55. What is Optional?
+
+#### 56. What is method reference?
+
+#### 57. Difference between map() and flatMap()?
+
+#### 58. What is parallel stream?
+
+#### 59. What are default methods?
+
+#### 60. What is Date/Time API?
+
+- - -
+
+## 🔹 SECTION 7: Spring & Spring Boot (3–6 Years)
 
 Very common in service-based companies.
 
-### 61. What is Spring Framework?
+#### 61. What is Spring Framework?
 
-### 62. What is Dependency Injection?
+#### 62. What is Dependency Injection?
 
-### 63. What is IOC?
+#### 63. What is IOC?
 
-### 64. What is Spring Boot?
+#### 64. What is Spring Boot?
 
-### 65. Difference between Spring and Spring Boot?
+#### 65. Difference between Spring and Spring Boot?
 
-### 66. What is @Component, @Service, @Repository?
+#### 66. What is @Component, @Service, @Repository?
 
-### 67. What is @Autowired?
+#### 67. What is @Autowired?
 
-### 68. What is REST API?
+#### 68. What is REST API?
 
-### 69. What is @RestController?
+#### 69. What is @RestController?
 
-### 70. What is Spring Security?
-
-- - -
-
-# 🔹 SECTION 8: Microservices & Cloud (Product Companies)
-
-### 71. What is Microservices architecture?
-
-### 72. Monolith vs Microservices?
-
-### 73. What is API Gateway?
-
-### 74. What is Circuit Breaker?
-
-### 75. What is Service Discovery?
-
-### 76. What is Docker?
-
-### 77. What is Kubernetes?
-
-### 78. What is CI/CD?
-
-### 79. What is distributed tracing?
-
-### 80. What is cloud-native development?
+#### 70. What is Spring Security?
 
 - - -
 
-# 🔹 SECTION 9: Database & Performance
+## 🔹 SECTION 8: Microservices & Cloud (Product Companies)
 
-### 81. Difference between JDBC and JPA?
+#### 71. What is Microservices architecture?
 
-### 82. What is Hibernate?
+#### 72. Monolith vs Microservices?
 
-### 83. What is Lazy vs Eager loading?
+#### 73. What is API Gateway?
 
-### 84. What is N+1 problem?
+#### 74. What is Circuit Breaker?
 
-### 85. What is indexing?
+#### 75. What is Service Discovery?
 
-### 86. What is transaction management?
+#### 76. What is Docker?
 
-### 87. ACID properties?
+#### 77. What is Kubernetes?
 
-### 88. What is connection pooling?
+#### 78. What is CI/CD?
 
-### 89. How to improve API performance?
+#### 79. What is distributed tracing?
 
-### 90. What is caching?
+#### 80. What is cloud-native development?
 
 - - -
 
-# 🔹 SECTION 10: Product-Based Company Advanced Questions
+## 🔹 SECTION 9: Database & Performance
+
+#### 81. Difference between JDBC and JPA?
+
+#### 82. What is Hibernate?
+
+#### 83. What is Lazy vs Eager loading?
+
+#### 84. What is N+1 problem?
+
+#### 85. What is indexing?
+
+#### 86. What is transaction management?
+
+#### 87. ACID properties?
+
+#### 88. What is connection pooling?
+
+#### 89. How to improve API performance?
+
+#### 90. What is caching?
+
+- - -
+
+## 🔹 SECTION 10: Product-Based Company Advanced Questions
 
 These test depth of understanding.
 
-### 91. Design a thread-safe Singleton class.
+#### 91. Design a thread-safe Singleton class.
 
-### 92. Explain Double Checked Locking.
+#### 92. Explain Double Checked Locking.
 
-### 93. How does ConcurrentHashMap work internally?
+#### 93. How does ConcurrentHashMap work internally?
 
-### 94. Explain Java memory model.
+#### 94. Explain Java memory model.
 
-### 95. What is happens-before relationship?
+#### 95. What is happens-before relationship?
 
-### 96. How would you design a rate limiter?
+#### 96. How would you design a rate limiter?
 
-### 97. How would you design a scalable logging system?
+#### 97. How would you design a scalable logging system?
 
-### 98. How would you handle 1 million concurrent users?
+#### 98. How would you handle 1 million concurrent users?
 
-### 99. How to debug memory leak?
+#### 99. How to debug memory leak?
 
-### 100. How to optimize high-throughput API?
+#### 100. How to optimize high-throughput API?
 
 - - -
 
-# 📊 Experience-Wise Interview Focus
+## 📊 Experience-Wise Interview Focus
 
-## 🟢 Freshers (0–2 Years)
+### 🟢 Freshers (0–2 Years)
 
 Focus:
 
@@ -290,7 +290,7 @@ Focus:
 * Basic multithreading
 * Simple Spring Boot
 
-## 🟡 3–4 Years
+### 🟡 3–4 Years
 
 Focus:
 
@@ -300,7 +300,7 @@ Focus:
 * Database optimization
 * REST API best practices
 
-## 🔵 5–6 Years
+### 🔵 5–6 Years
 
 Focus:
 
@@ -313,16 +313,16 @@ Focus:
 
 - - -
 
-# 🏢 Service vs Product Company Interview Pattern
+## 🏢 Service vs Product Company Interview Pattern
 
-## Service-Based Companies
+### Service-Based Companies
 
 * Strong fundamentals
 * Framework knowledge
 * Real-time project explanation
 * Debugging ability
 
-## Product-Based Companies
+### Product-Based Companies
 
 * Deep core Java
 * Multithreading
@@ -333,7 +333,7 @@ Focus:
 
 - - -
 
-# 🎯 Final Preparation Strategy
+## 🎯 Final Preparation Strategy
 
 1. Master Core Java deeply
 2. Practice DSA regularly
@@ -344,7 +344,7 @@ Focus:
 
 - - -
 
-# 🚀 Final Thoughts
+## 🚀 Final Thoughts
 
 Java interviews in 2026 are not just about syntax. They test:
 

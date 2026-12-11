@@ -5,7 +5,7 @@ layout: "legal"
 draft: false
 ---
 
-**Last Updated: December 28, 2025**
+**Last Updated: December 11, 2026**
 
 This Privacy Policy describes how CSRGO Blog ("we", "us", or "our") handles information when you use our website at https://blog.csrgo.com/ (the "Site").
 
@@ -30,14 +30,15 @@ While we do not collect personal data, we use third-party tools to understand ho
 *   **Google Analytics:** We use Google Analytics to track aggregate usage data (e.g., which pages are popular, visitor country, device type). Google Analytics uses cookies to collect this anonymous data. It does not identify you personally to us.
 *   **Cookies:** Most web browsers allow you to control cookies through their settings preferences. You may disable cookies at any time; however, this may limit your use of certain features on our website.
 
-## 4. Advertising
+## 4. Advertising (Google AdSense)
 
-Currently, we do not assist in serving direct advertisements. However, we reserve the right to introduce advertising (such as Google AdSense) in the future to support the maintenance of this Site.
+This Site uses Google AdSense to display advertisements that help keep our content free.
 
-If and when we implement advertising:
-*   Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to your website or other websites.
-*   Google's use of advertising cookies enables it and its partners to serve ads to your users based on their visit to your sites and/or other sites on the Internet.
-*   Users may opt out of personalized advertising by visiting [Ads Settings](https://www.google.com/settings/ads).
+*   Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites.
+*   Google's use of advertising cookies enables it and its partners to serve ads to our users based on their visit to this Site and/or other sites on the Internet.
+*   Users may opt out of personalised advertising by visiting [Google Ads Settings](https://www.google.com/settings/ads). You can also opt out of some third-party vendors' use of cookies for personalised advertising at [www.aboutads.info/choices](https://www.aboutads.info/choices/).
+*   For more information, see [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
+*   Where required by law (for example, for visitors in the European Economic Area, the UK and Switzerland), consent for personalised advertising is requested through a Google-certified consent message before such cookies are used.
 
 ## 5. External Links
 
@@ -49,4 +50,4 @@ We may update our Privacy Policy from time to time. We will notify you of any ch
 
 ## 7. Contact Us
 
-If you have any questions about this Privacy Policy, please contact us via email at: contact.csrgo@gmail.com
+If you have any questions about this Privacy Policy, please contact us via email at: [support@csrgo.com](mailto:support@csrgo.com) or through our [Contact page](/contact/).

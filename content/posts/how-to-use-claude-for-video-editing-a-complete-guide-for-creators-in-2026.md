@@ -30,7 +30,7 @@ draft: false
 ---
 <!--StartFragment-->
 
-# How to Use Claude for Video Editing: A Complete Guide for Creators in 2026
+## How to Use Claude for Video Editing: A Complete Guide for Creators in 2026
 
 Video editing involves much more than cutting clips and adding transitions. Creators spend hours planning stories, reviewing footage, writing narration, identifying useful moments, creating subtitles, organizing media, and preparing videos for different platforms.
 
@@ -44,7 +44,7 @@ This opens up new possibilities for creators who want to spend less time on repe
 
 In this guide, we will explore how to use Claude for video editing, how to connect it with creative tools, practical prompts, editing workflows, automation opportunities, and the limitations you should understand before using it in a real project.
 
-## 1. What Is Claude-Powered Video Editing?
+### 1. What Is Claude-Powered Video Editing?
 
 Claude-powered video editing means using Claude as an assistant for creative planning, production workflows, and supported editing operations.
 
@@ -68,13 +68,13 @@ Use Claude Code or Claude's developer tools to build scripts, utilities, and int
 
 The important distinction is that recommending an edit and executing an edit are different things. Direct editing requires access to the relevant files and a compatible tool or integration.
 
-## 2. How to Use Claude with Adobe Premiere Pro
+### 2. How to Use Claude with Adobe Premiere Pro
 
 Adobe Premiere Pro is widely used for YouTube videos, interviews, tutorials, advertisements, documentaries, and professional video production.
 
 Claude can complement Premiere Pro by helping with creative planning and, through supported integrations, certain editing workflows.
 
-### What is Adobe for creativity?
+#### What is Adobe for creativity?
 
 Adobe for creativity is a connector that brings supported Adobe creative capabilities into Claude. It was announced in April 2026 and provides access to tools across applications including Premiere, Photoshop, Illustrator, Firefly, Lightroom, Adobe Express, InDesign, and Adobe Stock.
 
@@ -84,7 +84,7 @@ To get started, open Claude, locate the Adobe for creativity connector, connect 
 
 The connector's available actions can vary according to your account, permissions, and the capabilities currently supported. Do not assume that every Premiere Pro timeline feature is available directly through Claude.
 
-### Example: Turn a horizontal video into a vertical video
+#### Example: Turn a horizontal video into a vertical video
 
 Suppose you recorded a horizontal video for YouTube and want to create a vertical version for Instagram Reels or YouTube Shorts.
 
@@ -101,13 +101,13 @@ With a supported Adobe connector workflow, you can describe the desired transfor
 
 However, automatic resizing does not guarantee perfect composition. If the speaker moves across the frame or several people appear together, you may need to refine the crop manually.
 
-### Example prompt
+#### Example prompt
 
 “Help me convert this horizontal video into a vertical video for YouTube Shorts. Preserve the main subject, keep important visual details within the frame, and avoid cropping captions or essential information. Review the framing throughout the clip and explain any limitations before finalizing the result.”
 
 This prompt describes the desired outcome and identifies what matters most.
 
-## 3. Use Claude to Plan and Structure a Video
+### 3. Use Claude to Plan and Structure a Video
 
 One of the most valuable applications of Claude is planning the edit before opening the timeline.
 
@@ -115,7 +115,7 @@ Many editing problems are actually storytelling problems. A video might contain 
 
 Claude can help you build a coherent structure before you begin detailed editing.
 
-### Create a scene-by-scene outline
+#### Create a scene-by-scene outline
 
 For a YouTube tutorial, the structure might include:
 
@@ -130,7 +130,7 @@ A travel video might instead follow a journey, beginning with an exciting highli
 
 Claude can adapt the structure to the intended audience, platform, duration, and tone.
 
-### Generate a shot list
+#### Generate a shot list
 
 A shot list identifies the visual material required for each part of the story.
 
@@ -162,11 +162,11 @@ Editing note: Remove pauses that do not contribute to understanding.
 
 A structured shot list makes it easier to identify missing footage before spending time on detailed editing.
 
-### Prompt to create an editing plan
+#### Prompt to create an editing plan
 
 “Act as an experienced video editor. Create a detailed editing plan for a video about \[topic]. The target audience is \[audience], the platform is \[platform], and the target duration is \[duration]. Divide the video into scenes. For each scene, specify its purpose, suggested visuals, narration, on-screen text, transition, and approximate duration. Prioritize clarity and storytelling over unnecessary effects.”
 
-## 4. Use Claude to Write Better Video Scripts
+### 4. Use Claude to Write Better Video Scripts
 
 A well-written script makes editing easier because it gives the video a clear narrative.
 
@@ -174,7 +174,7 @@ Claude can help create scripts for YouTube tutorials, technology explainers, pro
 
 The key is to write for the viewing experience rather than simply produce a well-written article.
 
-### Convert a blog article into a video script
+#### Convert a blog article into a video script
 
 Suppose you have written a blog post about Local AI.
 
@@ -190,7 +190,7 @@ The video can then demonstrate the concept before explaining the technical detai
 
 This creates a more engaging learning experience.
 
-### Generate narration and visual directions together
+#### Generate narration and visual directions together
 
 A useful production script distinguishes between what the audience hears and what they see.
 
@@ -204,13 +204,13 @@ Editing note: Keep the title visible long enough to read and avoid distracting a
 
 This format helps connect narration, visuals, and editing decisions.
 
-### Prompt for a complete production script
+#### Prompt for a complete production script
 
 “Write a production-ready YouTube script about \[topic] for \[audience]. Target a duration of \[duration]. Include a compelling opening hook, conversational narration, visual directions, screen-recording suggestions, on-screen text, and transitions between sections. Keep the spoken language natural. Separate narration from instructions that should not be spoken aloud. Avoid unsupported factual claims and flag information that needs verification.”
 
 A production-ready script can become the foundation for the entire editing workflow.
 
-## 5. Use Claude to Find Better Cuts and Improve Pacing
+### 5. Use Claude to Find Better Cuts and Improve Pacing
 
 Editing is largely about deciding what to keep, what to remove, and when to show it.
 
@@ -218,7 +218,7 @@ Claude can help with these decisions when you provide a transcript, timestamps, 
 
 It should not be assumed to know what happens in a video it has not received. If you provide only a transcript, Claude can reason about the dialogue but may not know the actual visual quality of each shot.
 
-### Remove unnecessary dialogue
+#### Remove unnecessary dialogue
 
 Imagine an interview follows this pattern:
 
@@ -232,7 +232,7 @@ Claude can review the transcript and suggest which sections are redundant.
 
 You can ask it to preserve the original meaning while making the conversation more concise.
 
-### Improve pacing without removing important context
+#### Improve pacing without removing important context
 
 Fast editing is not always good editing.
 
@@ -246,7 +246,7 @@ Ask Claude to distinguish between:
 * Explanations necessary for comprehension.
 * Sections that should remain intact.
 
-### Prompt for transcript-based editing
+#### Prompt for transcript-based editing
 
 “Review the transcript below and recommend edits for a clear, engaging video. Identify repetitive passages, unnecessary introductions, long verbal detours, and sections that could be shortened. Preserve important facts, the speaker's intended meaning, and natural conversational rhythm. For every recommendation, provide the original timestamp, the proposed action, and a short explanation. Do not invent timestamps that are not present in the transcript.”
 
@@ -254,7 +254,7 @@ This is particularly useful for interviews, podcasts, lectures, tutorials, and w
 
 Claude's suggestions are an editing plan, not a guarantee that the resulting video will flow naturally. Review the surrounding footage and audio before applying the changes.
 
-## 6. Use Claude to Generate and Improve Subtitles
+### 6. Use Claude to Generate and Improve Subtitles
 
 Subtitles are important for social media, educational content, interviews, and videos watched without sound.
 
@@ -262,7 +262,7 @@ Claude can help clean up an existing transcript, correct punctuation, improve re
 
 For accurate timing, start with a transcript generated by a suitable speech-recognition tool or video editor.
 
-### What Claude can improve
+#### What Claude can improve
 
 Grammar and punctuation: Correct obvious transcription and punctuation errors without changing the speaker's meaning.
 
@@ -276,7 +276,7 @@ Terminology: Check technical names, product names, and acronyms against a glossa
 
 Subtitle formatting: Help prepare or validate an SRT subtitle file when timestamps are available.
 
-### Example subtitle workflow
+#### Example subtitle workflow
 
 1. Generate a transcript from your video.
 2. Review it for missing words and incorrect technical terms.
@@ -286,13 +286,13 @@ Subtitle formatting: Help prepare or validate an SRT subtitle file when timestam
 6. Watch the complete video with subtitles enabled.
 7. Correct timing and transcription errors.
 
-### Prompt for subtitle cleanup
+#### Prompt for subtitle cleanup
 
 “Clean up the following subtitle transcript for a professional educational video. Correct punctuation and obvious transcription errors while preserving the speaker's meaning. Keep timestamps unchanged. Break overly long captions into readable segments without changing their sequence. Do not invent dialogue, names, or timestamps. Return the complete result in SRT format.”
 
 If the original transcript is inaccurate, Claude may not reconstruct the exact spoken words. Always check subtitles against the audio, especially for names, numbers, technical terms, and multilingual speech.
 
-## 7. Use Claude to Create Short Videos from Long Videos
+### 7. Use Claude to Create Short Videos from Long Videos
 
 Repurposing long-form content into short videos is a common challenge for creators.
 
@@ -300,7 +300,7 @@ A one-hour podcast, interview, webinar, or tutorial may contain several moments 
 
 Claude can help identify candidate sections from a transcript and propose how each could be adapted for short-form platforms.
 
-### What makes a good short clip?
+#### What makes a good short clip?
 
 A useful short clip usually has a clear point and does not require viewers to watch the entire original video to understand it.
 
@@ -316,7 +316,7 @@ Look for sections containing:
 
 Claude can evaluate transcript passages for these qualities, suggest possible openings, and recommend how to shorten the narration.
 
-### Example workflow
+#### Example workflow
 
 Imagine you have a 45-minute interview with a software developer.
 
@@ -334,19 +334,19 @@ For each candidate, request:
 
 You then review the actual footage, select the best sections, and create the final edits in your video editor.
 
-### Prompt for short-form clips
+#### Prompt for short-form clips
 
 “Analyze the following timestamped transcript and identify up to ten promising short-video segments for YouTube Shorts, Instagram Reels, or similar platforms. Each segment should communicate one clear idea and work independently. Provide the original start and end timestamps, a suggested hook, the core message, recommended cuts, and a short title. Do not invent timestamps. Flag any segment that depends on context from the full video.”
 
 A good transcript-based candidate is not necessarily a good visual clip. Check facial expressions, demonstrations, background action, audio quality, and framing before selecting the final clips.
 
-## 8. Use Claude to Improve Video Hooks and Viewer Retention
+### 8. Use Claude to Improve Video Hooks and Viewer Retention
 
 A video can be technically well-edited but still struggle to hold attention if its opening is unclear.
 
 Claude can help evaluate whether the opening establishes a useful question, whether the video delivers on its promise, and whether the sequence of ideas is logical.
 
-### Improve the opening hook
+#### Improve the opening hook
 
 Compare these two introductions.
 
@@ -358,7 +358,7 @@ The second example establishes a subject and promises a practical outcome.
 
 The best hook depends on the content. A documentary may benefit from suspense, while a technical tutorial may benefit from a clear problem and an immediate demonstration.
 
-### Identify slow sections
+#### Identify slow sections
 
 Provide Claude with a video outline or transcript and ask it to identify sections where:
 
@@ -370,11 +370,11 @@ Provide Claude with a video outline or transcript and ask it to identify section
 
 Claude can suggest improvements, but it cannot reliably determine audience retention from a transcript alone. Actual retention data from your publishing platform is more useful for understanding how viewers respond.
 
-### Prompt for retention improvements
+#### Prompt for retention improvements
 
 “Review this video outline as an experienced editor. Identify the strongest opening, sections that may feel slow, repeated explanations, and opportunities to demonstrate rather than explain. Suggest specific improvements while preserving the video's purpose and accuracy. Do not recommend misleading hooks, exaggerated claims, or edits that misrepresent the original content.”
 
-## 9. Use Claude to Automate Repetitive Editing Tasks
+### 9. Use Claude to Automate Repetitive Editing Tasks
 
 The more videos you produce, the more time you spend on recurring production work.
 
@@ -382,7 +382,7 @@ Examples include naming files, organizing assets, generating metadata, preparing
 
 Claude can help standardize these tasks. When connected to suitable tools or used to generate scripts, it can also support certain forms of automation.
 
-### Organize footage
+#### Organize footage
 
 For a project with hundreds of files, a consistent naming and folder structure can make editing easier.
 
@@ -402,7 +402,7 @@ If you provide filenames or metadata, Claude can help propose descriptive names 
 
 Do not assume it can determine the contents of a video simply from an arbitrary filename.
 
-### Create editing checklists
+#### Create editing checklists
 
 Claude can generate reusable checklists for different types of videos.
 
@@ -420,7 +420,7 @@ For a YouTube tutorial, a checklist might cover:
 
 A standardized checklist reduces the likelihood of forgetting routine quality checks.
 
-### Generate scripts for batch processing
+#### Generate scripts for batch processing
 
 Developers can ask Claude to write scripts that automate operations such as file renaming, metadata extraction, media inventory creation, or supported video conversion workflows.
 
@@ -430,13 +430,13 @@ This does not require Claude to edit the video directly. Instead, Claude helps c
 
 Before running automation on production media, test it on copies and confirm that the script handles filenames, errors, and existing files safely.
 
-## 10. Use Claude Code to Build Custom Video Editing Tools
+### 10. Use Claude Code to Build Custom Video Editing Tools
 
 Claude Code is designed to assist with coding tasks. For video creators who are comfortable with programming, it can help build small utilities around an existing editing workflow.
 
 This is different from simply chatting with Claude about an edit. You are using an AI coding assistant to create or modify software.
 
-### Examples of custom tools
+#### Examples of custom tools
 
 Video inventory generator
 
@@ -458,13 +458,13 @@ Batch export support
 
 Where a supported editor or media tool exposes a suitable interface, develop a workflow for preparing repeatable export jobs.
 
-### Example prompt for Claude Code
+#### Example prompt for Claude Code
 
 “Help me build a small Python utility for my video editing workflow. It should scan a selected folder of video files, collect each filename, file size, duration, and media format, and export the results to CSV. Do not modify or delete any media. Include error handling for unreadable files, explain the dependencies, and provide a way to test the tool on a sample folder.”
 
 This is a practical starting point because the result is relatively easy to verify.
 
-### Can Claude automate an entire editing application?
+#### Can Claude automate an entire editing application?
 
 Automation may be possible through supported APIs, application-specific integrations, or computer-control tools. However, Claude Code should not be assumed to control every editing application directly out of the box.
 
@@ -472,13 +472,13 @@ Developers can build systems using Claude's computer-use capabilities, which pro
 
 For professional editing, application-specific APIs and integrations are preferable when they support the required operations. Desktop automation can be more fragile because it depends on the application's visible interface.
 
-## 11. Using Claude with DaVinci Resolve, CapCut, and Other Editors
+### 11. Using Claude with DaVinci Resolve, CapCut, and Other Editors
 
 Claude does not need to be directly integrated into every editor to be useful.
 
 You can use it alongside your existing software for planning, transcript analysis, scripting, documentation, and workflow design.
 
-### DaVinci Resolve
+#### DaVinci Resolve
 
 DaVinci Resolve combines video editing, color correction, visual effects, and audio post-production.
 
@@ -494,7 +494,7 @@ You can ask Claude to help with:
 
 If you want Claude to manipulate Resolve directly, you need an appropriate integration, API, or automation mechanism. Availability and capabilities should be verified for your specific version and setup.
 
-### CapCut
+#### CapCut
 
 CapCut is commonly used for short-form social videos.
 
@@ -512,7 +512,7 @@ You can then apply those recommendations manually in CapCut.
 
 Direct control of CapCut should not be assumed unless a supported integration or automation method is available.
 
-### Other editors
+#### Other editors
 
 The same approach works with other editing applications.
 
@@ -520,7 +520,7 @@ First identify which parts of your workflow require creative judgment, which inv
 
 Use Claude for the tasks it handles well, and let the editor perform operations that require precise timeline, audio, visual, or export control.
 
-## 12. Can Claude Edit a Video from a Single Prompt?
+### 12. Can Claude Edit a Video from a Single Prompt?
 
 A single prompt can describe a goal, but it does not guarantee a finished, professionally edited video.
 
@@ -570,25 +570,25 @@ Ask Claude to help troubleshoot specific issues, then make and review additional
 
 This iterative approach is more reliable than expecting a single instruction to solve every creative and technical decision.
 
-## 13. Complete Workflow: Create a YouTube Video with Claude
+### 13. Complete Workflow: Create a YouTube Video with Claude
 
 Let's walk through a practical example.
 
 Suppose you want to create a six-minute YouTube video explaining how beginners can use AI tools in software development.
 
-### Step 1: Define the video
+#### Step 1: Define the video
 
 Tell Claude the topic, audience, desired duration, tone, and intended outcome.
 
 Ask it to create an outline with a strong opening, four main sections, practical examples, and a concise conclusion.
 
-### Step 2: Generate the script
+#### Step 2: Generate the script
 
 Ask Claude to write the narration in natural spoken language.
 
 Require it to separate spoken dialogue from visual instructions and flag facts that need verification.
 
-### Step 3: Prepare the visuals
+#### Step 3: Prepare the visuals
 
 For each section, request suggestions for:
 
@@ -601,31 +601,31 @@ For each section, request suggestions for:
 
 Use only visuals that accurately represent the content.
 
-### Step 4: Record the narration and footage
+#### Step 4: Record the narration and footage
 
 Record the presenter, screen demonstrations, and supporting material.
 
 Keep the files organized so that you can locate each scene easily.
 
-### Step 5: Create a rough cut
+#### Step 5: Create a rough cut
 
 Import the footage into your preferred editor.
 
 Use Claude's outline and scene plan to assemble the initial sequence. If you have a transcript, ask Claude to identify repetition and suggest specific cuts.
 
-### Step 6: Improve pacing
+#### Step 6: Improve pacing
 
 Review the first cut and identify sections that feel slow or unclear.
 
 Provide the relevant transcript or section descriptions to Claude and request targeted recommendations.
 
-### Step 7: Prepare captions
+#### Step 7: Prepare captions
 
 Generate a transcript using a suitable transcription tool. Ask Claude to correct and segment the captions while preserving timestamps.
 
 Import the captions and review them against the video.
 
-### Step 8: Perform a final quality check
+#### Step 8: Perform a final quality check
 
 Watch the entire video and verify:
 
@@ -638,7 +638,7 @@ Watch the entire video and verify:
 * Music and other assets are properly licensed.
 * The exported file meets the platform's requirements.
 
-### Step 9: Prepare publishing materials
+#### Step 9: Prepare publishing materials
 
 Ask Claude to create accurate title options, a description, chapter headings, and short promotional captions.
 
@@ -646,89 +646,89 @@ Review everything before publishing.
 
 The result is a workflow in which Claude assists at multiple stages while you retain control over the creative decisions and final output.
 
-## 14. Ready-to-Use Claude Prompts for Video Editors
+### 14. Ready-to-Use Claude Prompts for Video Editors
 
 The following prompts can be adapted to your own projects.
 
-### Prompt 1: Create a Video Editing Plan
+#### Prompt 1: Create a Video Editing Plan
 
 Act as a professional video editor. Create a detailed editing plan for my video about \[topic]. The target audience is \[audience], the platform is \[platform], and the target duration is \[duration]. Divide the video into scenes and describe the purpose, visuals, narration, on-screen text, and transitions for each scene. Keep the structure clear and avoid unnecessary effects.
 
-### Prompt 2: Review a Video Transcript
+#### Prompt 2: Review a Video Transcript
 
 Analyze the following timestamped transcript and recommend edits to improve clarity and pacing. Identify repetitive passages, unnecessary pauses, long explanations, and possible cuts. Preserve important context and the speaker's intended meaning. Include original timestamps and explain each recommendation. Do not invent missing timestamps.
 
-### Prompt 3: Create YouTube Shorts
+#### Prompt 3: Create YouTube Shorts
 
 Review this transcript and suggest five short-video candidates for YouTube Shorts or Instagram Reels. Each candidate should have a clear central idea, a strong but accurate hook, and enough context to stand alone. Provide original timestamps, suggested cuts, on-screen captions, and a title. Do not invent content that the speaker did not say.
 
-### Prompt 4: Improve Subtitles
+#### Prompt 4: Improve Subtitles
 
 Review this subtitle file for punctuation, readability, and obvious transcription errors. Preserve the original meaning and timestamps. Keep captions concise and suitable for the intended audience. Flag uncertain words rather than guessing. Return the complete corrected subtitle file in SRT format.
 
-### Prompt 5: Improve Editing Quality
+#### Prompt 5: Improve Editing Quality
 
 Review the following video outline and editing notes. Identify the three most important changes that would improve storytelling, clarity, and pacing. Explain why each change matters and give specific recommendations. Do not suggest changes merely for visual decoration.
 
-### Prompt 6: Repurpose a Long Video
+#### Prompt 6: Repurpose a Long Video
 
 Help me repurpose this long-form video into content for multiple platforms. Suggest suitable short clips, a concise summary, social captions, and alternative titles. Preserve the original meaning and avoid misleading claims. Base recommendations on the supplied transcript and clearly identify any assumptions.
 
-### Prompt 7: Organize a Video Project
+#### Prompt 7: Organize a Video Project
 
 Design a practical folder and naming convention for a video editing project containing raw footage, audio recordings, music, graphics, subtitles, project files, and exports. Explain how to organize revisions and backups. Do not rename or move any existing files unless I explicitly approve the proposed changes.
 
-### Prompt 8: Automate Repetitive Editing Tasks
+#### Prompt 8: Automate Repetitive Editing Tasks
 
 Help me identify repetitive tasks in my current video editing workflow that could be automated safely. Separate tasks that can be handled with a simple script from tasks requiring an editor-specific API or desktop automation. For each task, explain the required inputs, expected output, limitations, and how to test it without risking original media.
 
-## 15. Limitations and Mistakes to Avoid
+### 15. Limitations and Mistakes to Avoid
 
 Claude can make video production more efficient, but it is important to understand what it cannot reliably determine from text alone.
 
-### It may not understand footage it has not received
+#### It may not understand footage it has not received
 
 A transcript tells Claude what was said, but not necessarily what appeared on screen.
 
 To evaluate shot quality, framing, facial expressions, visual continuity, or action, provide suitable visual context or use a tool that can inspect the actual footage.
 
-### It may recommend incorrect cuts
+#### It may recommend incorrect cuts
 
 A sentence that appears repetitive in a transcript may be important when paired with a visual demonstration.
 
 Inspect the footage surrounding a suggested cut before applying it.
 
-### It may generate inaccurate captions
+#### It may generate inaccurate captions
 
 Names, numbers, accents, background speech, and technical terminology can cause transcription errors.
 
 Compare the output with the original audio.
 
-### It may misunderstand editing instructions
+#### It may misunderstand editing instructions
 
 A natural-language request can be ambiguous. For example, “make it faster” might mean shorten the duration, increase playback speed, remove pauses, or improve pacing.
 
 Specify the intended change.
 
-### Integrations have limited capabilities
+#### Integrations have limited capabilities
 
 A connected application may expose only a subset of its full functionality. Access may also depend on permissions, account configuration, or subscription requirements.
 
 Check the current integration documentation rather than assuming every action is supported.
 
-### Automation can damage project files
+#### Automation can damage project files
 
 Scripts and desktop automation can rename, move, overwrite, or delete the wrong files if poorly designed.
 
 Use backups, test on copies, review proposed actions, and require confirmation before destructive operations.
 
-### Creative judgment still matters
+#### Creative judgment still matters
 
 An AI-generated edit can be technically consistent but emotionally flat. Rhythm, humor, suspense, music, and visual emphasis require careful review.
 
 Use Claude to accelerate decisions, not to eliminate creative judgment.
 
-## 16. Privacy, Copyright, and Professional Considerations
+### 16. Privacy, Copyright, and Professional Considerations
 
 Video projects often contain confidential footage, personal information, unreleased products, client assets, and licensed media.
 
@@ -748,7 +748,7 @@ Keep a human review step. Review the final cut, particularly when the video cont
 
 Claude's connected tools can expand what it can do, so review the permissions you grant and the actions those integrations are allowed to perform.
 
-## 17. Is Claude Worth Using for Video Editing?
+### 17. Is Claude Worth Using for Video Editing?
 
 Claude is especially useful when the time-consuming part of editing involves planning, reviewing text, organizing information, writing narration, or designing repeatable workflows.
 
@@ -768,7 +768,7 @@ For precise timeline manipulation, color grading, audio mixing, motion graphics,
 
 The greatest benefit comes from combining the strengths of both: Claude can help reason about the content and coordinate supported tasks, while the editor provides precise control over the final media.
 
-## 18. Conclusion
+### 18. Conclusion
 
 Claude can become a valuable assistant throughout the video production process, from the first script draft to the final publishing checklist.
 
@@ -782,7 +782,7 @@ For experienced creators and developers, the next step is to connect suitable to
 
 The goal is not to let AI make every creative decision. It is to spend less time on repetitive work and more time on storytelling, visual quality, and the experience you want viewers to have.
 
-## Official Resources
+### Official Resources
 
 Claude for Creative Work: [https://www.anthropic.com/news/claude-for-creative-work](https://www.anthropic.com/news/claude-for-creative-work?utm_source=chatgpt.com)
 

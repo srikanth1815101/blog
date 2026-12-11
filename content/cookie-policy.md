@@ -5,7 +5,7 @@ layout: "legal"
 draft: false
 ---
 
-**Last Updated: December 28, 2025**
+**Last Updated: December 11, 2026**
 
 This Cookie Policy explains how CSRGO Blog ("we", "us", and "our") uses cookies and similar technologies to recognize you when you visit our website at https://blog.csrgo.com/. It explains what these technologies are and why we use them, as well as your rights to control our use of them.
 
@@ -20,14 +20,14 @@ Since this Site is a static blog with no login functionality, **we do not use fi
 However, we may use cookies for the following purposes:
 
 *   **Analytics:** To understand how visitors use the Site (e.g., counting visitors, checking popular pages).
-*   **Future Advertising:** If we display ads in the future, our advertising partners may use cookies to serve relevant ads.
+*   **Advertising:** Our advertising partner, Google AdSense, uses cookies to serve and measure ads.
 
 ## 3. Third-Party Cookies
 
-Because we rely on third-party services for hosting, analytics, and potential advertising, these parties may set cookies on your device:
+Because we rely on third-party services for hosting, analytics, and advertising, these parties may set cookies on your device:
 
 *   **Google Analytics:** Used to collect anonymous statistical data about usage of the website.
-*   **Google AdSense (Future):** If and when implemented, Google may use cookies (such as the DoubleClick cookie) to serve ads based on your visit to this Site and other sites on the Internet.
+*   **Google AdSense:** Google and its partners use cookies (such as the DoubleClick cookie) to serve ads based on your visits to this Site and other sites on the Internet. You can learn more at [How Google uses cookies in advertising](https://policies.google.com/technologies/ads).
 *   **GitHub Pages:** Our hosting provider may use cookies necessary for the secure operation of the hosting platform.
 
 ## 4. Your Control Over Cookies

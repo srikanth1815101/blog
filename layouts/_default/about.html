@@ -55,6 +55,13 @@
   </div>
 </section>
 
+<!-- SECTION 3: About the blog (content/about.md) -->
+<section class="py-16 md:py-24 px-4">
+  <div class="max-w-3xl mx-auto prose prose-lg dark:prose-invert">
+    {{ .Content }}
+  </div>
+</section>
+
 <style>
   @keyframes fadeInUp { 0% { opacity: 0; transform: translateY(40px); } 100% { opacity: 1; transform: translateY(0); } }
   .animate-fade-in-up { animation: fadeInUp 1s cubic-bezier(.39,.575,.565,1.000) both; }

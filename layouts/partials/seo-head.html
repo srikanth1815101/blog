@@ -1,0 +1,64 @@
+{{- /* SEO head: title, description, canonical, robots, social tags, structured data */ -}}
+{{- $site := .Site.Title -}}
+{{- $title := .Title -}}
+{{- if .IsHome -}}
+  {{- $title = printf "%s: AI Tools, Java Backend Roadmaps & Tech News" $site -}}
+{{- else if le (len .Title) 52 -}}
+  {{- $title = printf "%s | %s" .Title $site -}}
+{{- end -}}
+{{- $desc := "" -}}
+{{- if .IsHome -}}
+  {{- $desc = "CSRGO Blog: practical guides on AI tools and agents, Java and Spring Boot backend roadmaps, interview preparation and the latest tech news, explained simply." -}}
+{{- else if .Description -}}
+  {{- $desc = .Description -}}
+{{- else if .IsPage -}}
+  {{- $desc = .Summary | plainify -}}
+{{- else -}}
+  {{- $desc = printf "%s on the CSRGO Blog: AI tools, Java backend roadmaps, interview preparation and tech news." .Title -}}
+{{- end -}}
+{{- $desc = $desc | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+{{- if gt (len $desc) 160 }}{{ $desc = $desc | truncate 157 }}{{ end -}}
+{{- $isPost := and .IsPage (eq .Section "posts") -}}
+{{- $image := "logo.png" | absURL -}}
+{{- with .Params.thumbnail }}{{ $image = . | absURL }}{{ end -}}
+{{- $noindex := or (in (slice "taxonomy" "term") .Kind) (eq .Kind "404") -}}
+    <title>{{ $title }}</title>
+    <link rel="canonical" href="{{ .Permalink }}">
+    <meta name="description" content="{{ $desc }}">
+    <meta name="robots" content="{{ if $noindex }}noindex, follow{{ else }}index, follow, max-image-preview:large{{ end }}">
+    <meta name="author" content="{{ .Params.author | default .Site.Params.author }}">
+
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:type" content="{{ if $isPost }}article{{ else }}website{{ end }}">
+    <meta property="og:url" content="{{ .Permalink }}">
+    <meta property="og:title" content="{{ .Title | default $site }}">
+    <meta property="og:description" content="{{ $desc }}">
+    <meta property="og:image" content="{{ $image }}">
+    <meta property="og:site_name" content="{{ $site }}">
+    <meta property="og:locale" content="en_US">
+{{- if $isPost }}
+    <meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+    <meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">
+    {{- range .Params.tags }}
+    <meta property="article:tag" content="{{ . }}">
+    {{- end }}
+{{- end }}
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="{{ if .Params.thumbnail }}summary_large_image{{ else }}summary{{ end }}">
+    <meta name="twitter:title" content="{{ .Title | default $site }}">
+    <meta name="twitter:description" content="{{ $desc }}">
+    <meta name="twitter:image" content="{{ $image }}">
+
+    <!-- RSS -->
+    <link rel="alternate" type="application/rss+xml" title="{{ $site }}" href="{{ "index.xml" | absURL }}">
+{{- $org := dict "@type" "Organization" "name" "CSRGO" "url" "https://csrgo.com/" "logo" (dict "@type" "ImageObject" "url" ("logo.png" | absURL)) -}}
+{{- if .IsHome }}
+    <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" $site "url" ("/" | absURL) "description" $desc "publisher" $org | jsonify | safeJS }}</script>
+{{- else if $isPost }}
+{{- $ld := dict "@context" "https://schema.org" "@type" "BlogPosting" "headline" (.Title | truncate 110) "description" $desc "image" (slice $image) "url" .Permalink "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink) "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00") "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00") "author" (dict "@type" "Person" "name" "Srikanth" "url" ("/about/" | absURL)) "publisher" $org "inLanguage" "en" -}}
+{{- with .Params.tags }}{{ $ld = merge $ld (dict "keywords" (delimit . ", ")) }}{{ end -}}
+{{- with .ReadingTime }}{{ $ld = merge $ld (dict "wordCount" $.WordCount) }}{{ end }}
+    <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+    <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" (slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" ("/" | absURL)) (dict "@type" "ListItem" "position" 2 "name" "Posts" "item" ("/posts/" | absURL)) (dict "@type" "ListItem" "position" 3 "name" .Title "item" .Permalink)) | jsonify | safeJS }}</script>
+{{- end }}

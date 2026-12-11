@@ -23,7 +23,7 @@ draft: false
 ---
 <!--StartFragment-->
 
-# Introduction
+## Introduction
 
 AI-assisted development is evolving beyond simple prompts.
 
@@ -44,7 +44,7 @@ For Java and Spring Boot developers, this is a **major shift in how development 
 
 - - -
 
-# What Are Agent Skills?
+## What Are Agent Skills?
 
 Agent Skills are **reusable instruction modules** that guide AI behavior.
 
@@ -71,7 +71,7 @@ Then the AI:
 
 - - -
 
-# What is `skill.md`?
+## What is `skill.md`?
 
 `skill.md` is a structured markdown file that defines how an AI agent should behave for specific tasks.
 
@@ -83,7 +83,7 @@ It contains:
 * workflow rules
 * architecture guidelines
 
-## Example Structure of `skill.md`
+### Example Structure of `skill.md`
 
 Here’s a simplified example:
 
@@ -110,7 +110,7 @@ Generate production-ready Spring Boot APIs following enterprise standards.
 - Follow best practices
 ```
 
-## What Happens Internally
+### What Happens Internally
 
 When you use an AI system:
 
@@ -120,7 +120,7 @@ When you use an AI system:
 
 - - -
 
-# Why Agent Skills Matter in Software Development
+## Why Agent Skills Matter in Software Development
 
 Traditional AI usage:
 
@@ -140,7 +140,7 @@ With Agent Skills:
 
 - - -
 
-# Importance for Java & Spring Boot Developers
+## Importance for Java & Spring Boot Developers
 
 Java backend development involves **repetitive architectural patterns**.
 
@@ -158,7 +158,7 @@ Instead of rewriting these rules every time, Agent Skills allow you to:
 * define once
 * reuse everywhere
 
-## Example Use Case: Spring Boot API Development
+### Example Use Case: Spring Boot API Development
 
 Without skills:
 
@@ -184,9 +184,9 @@ And AI already knows:
 
 - - -
 
-# Real Enterprise Benefits
+## Real Enterprise Benefits
 
-## 1️⃣ Consistency Across Teams
+### 1️⃣ Consistency Across Teams
 
 In large organizations:
 
@@ -200,7 +200,7 @@ With Agent Skills:
 * AI enforces standards automatically
 * Code becomes consistent
 
-## 2️⃣ Faster Development
+### 2️⃣ Faster Development
 
 Agent Skills reduce:
 
@@ -213,7 +213,7 @@ Developers can focus on:
 * business logic
 * problem solving
 
-## 3️⃣ Reduced Cognitive Load
+### 3️⃣ Reduced Cognitive Load
 
 Developers no longer need to remember:
 
@@ -225,11 +225,11 @@ The skill handles it.
 
 - - -
 
-# Token Optimization: How Skills Save Cost
+## Token Optimization: How Skills Save Cost
 
 This is one of the **most underrated benefits**.
 
-## Without Skills
+### Without Skills
 
 Each request includes:
 
@@ -250,7 +250,7 @@ This increases:
 * cost
 * latency
 
-## With Skills
+### With Skills
 
 * Instructions are predefined
 * Not repeated in every request
@@ -266,9 +266,9 @@ Result:
 
 - - -
 
-# How Agent Skills Improve Code Quality
+## How Agent Skills Improve Code Quality
 
-## Enforced Best Practices
+### Enforced Best Practices
 
 Skills ensure:
 
@@ -276,7 +276,7 @@ Skills ensure:
 * correct design patterns
 * consistent naming conventions
 
-## Reduced Human Error
+### Reduced Human Error
 
 Developers often forget:
 
@@ -286,7 +286,7 @@ Developers often forget:
 
 Skills enforce them automatically.
 
-## Better Maintainability
+### Better Maintainability
 
 Generated code is:
 
@@ -298,9 +298,9 @@ Which is critical for enterprise systems.
 
 - - -
 
-# Advanced Use Cases in Enterprise Development
+## Advanced Use Cases in Enterprise Development
 
-## 1. Microservices Standards Skill
+### 1. Microservices Standards Skill
 
 Define rules like:
 
@@ -309,7 +309,7 @@ Define rules like:
 * error handling structure
 * service communication pattern
 
-## 2. Security Skill
+### 2. Security Skill
 
 Enforce:
 
@@ -317,7 +317,7 @@ Enforce:
 * role-based access
 * secure headers
 
-## 3. Database Skill
+### 3. Database Skill
 
 Define:
 
@@ -325,7 +325,7 @@ Define:
 * naming conventions
 * query optimization
 
-## 4. Logging & Monitoring Skill
+### 4. Logging & Monitoring Skill
 
 Standardize:
 
@@ -335,16 +335,16 @@ Standardize:
 
 - - -
 
-# How to Create Effective `skill.md`
+## How to Create Effective `skill.md`
 
-## 1️⃣ Be Specific
+### 1️⃣ Be Specific
 
 Avoid vague instructions.
 
 ❌ “Write clean code”\
 ✅ “Use layered architecture and DTO pattern”
 
-## 2️⃣ Define Constraints
+### 2️⃣ Define Constraints
 
 Clearly define what NOT to do.
 
@@ -353,11 +353,11 @@ Example:
 * Do not expose entity directly
 * Do not skip validation
 
-## 3️⃣ Include Output Expectations
+### 3️⃣ Include Output Expectations
 
 Tell AI what a “good output” looks like.
 
-## 4️⃣ Keep It Modular
+### 4️⃣ Keep It Modular
 
 Create multiple skills:
 
@@ -365,7 +365,7 @@ Create multiple skills:
 * Security skill
 * Testing skill
 
-## 5️⃣ Continuously Improve
+### 5️⃣ Continuously Improve
 
 Update skills based on:
 
@@ -375,9 +375,9 @@ Update skills based on:
 
 - - -
 
-# Challenges & Limitations
+## Challenges & Limitations
 
-## Over-Reliance on Skills
+### Over-Reliance on Skills
 
 Developers must still:
 
@@ -385,7 +385,7 @@ Developers must still:
 * review AI output
 * validate logic
 
-## Poorly Designed Skills
+### Poorly Designed Skills
 
 Bad skills can lead to:
 
@@ -393,7 +393,7 @@ Bad skills can lead to:
 * rigid workflows
 * reduced flexibility
 
-## Context Limitations
+### Context Limitations
 
 Skills improve context usage but don’t eliminate:
 
@@ -402,21 +402,21 @@ Skills improve context usage but don’t eliminate:
 
 - - -
 
-# Experience-Based Impact
+## Experience-Based Impact
 
-## Freshers (0–2 Years)
+### Freshers (0–2 Years)
 
 * Learn best practices faster
 * Avoid bad coding habits
 * Improve structured thinking
 
-## Mid-Level Developers (3–6 Years)
+### Mid-Level Developers (3–6 Years)
 
 * Increase productivity
 * Standardize code across teams
 * Focus more on business logic
 
-## Senior Developers (7+ Years)
+### Senior Developers (7+ Years)
 
 * Define organization-wide standards
 * Build reusable AI workflows
@@ -424,7 +424,7 @@ Skills improve context usage but don’t eliminate:
 
 - - -
 
-# Future of Agent Skills in Software Engineering
+## Future of Agent Skills in Software Engineering
 
 Agent Skills are a step toward:
 
@@ -441,7 +441,7 @@ In the future:
 
 - - -
 
-# Final Takeaway
+## Final Takeaway
 
 Agent Skills and `skill.md` represent a major evolution in AI-assisted development.
 
